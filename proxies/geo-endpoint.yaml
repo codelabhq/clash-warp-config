@@ -1,31 +1,31 @@
 proxies:
   - name: "[🌍] 🇳🇱 Нидерланды"
-    server: nl.tribukvy.ltd
+    server: nl.llimonix.pw
     port: 4500
   - name: "[🌍] 🇵🇱 Польша"
-    server: pl.tribukvy.ltd
+    server: pl.llimonix.pw
     port: 4500
   - name: "[🌍] 🇷🇺 Россия"
-    server: ru0.tribukvy.ltd
+    server: ru0.llimonix.pw
     port: 4500
   - name: "[🌍] 🇫🇮 Финляндия"
-    server: fi.tribukvy.ltd
+    server: fi.llimonix.pw
     port: 4500
   - name: "[🌍] 🇩🇪 Германия"
-    server: de.tribukvy.ltd
+    server: de.llimonix.pw
     port: 4500
   - name: "[🌍] 🇱🇻 Латвия"
-    server: lv.tribukvy.ltd
+    server: lv.llimonix.pw
     port: 4500
   - name: "[🌍] 🇪🇪 Эстония"
-    server: ee.tribukvy.ltd
+    server: ee.llimonix.pw
     port: 4500
   - name: "[🌍] TEL 🇵🇱 Польша"
-    server: tel.pl.tribukvy.ltd
+    server: tel.pl.llimonix.pw
     port: 4500
   - name: "[🌍] TEL 🇫🇮 Финляндия"
-    server: tel.fi.tribukvy.ltd
+    server: tel.fi.llimonix.pw
     port: 4500
   - name: "[🌍] TEL 🇩🇪 Германия"
-    server: tel.de.tribukvy.ltd
+    server: tel.de.llimonix.pw
     port: 4500
