@@ -1,8 +1,8 @@
 # === BEGIN AMNEZIA ANCHORS (auto-generated from settings/amnezia.yaml — do not edit) ===
 amnezia-common: &amnezia-common
-  jc: 4
-  jmin: 40
-  jmax: 70
+  jc: 6
+  jmin: 10
+  jmax: 50
   s1: 0
   s2: 0
   h1: 1
