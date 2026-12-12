@@ -39,3 +39,11 @@ payload:
     - IP-CIDR,2001:b28:f23c::/47
     - IP-CIDR,2001:b28:f23f::/48
     - IP-CIDR,2a0a:f280::/32
+    # === WEBAPP ПРИЛОЖЕНИЙ В ТЕЛЕГРАМ ===
+    - DOMAIN-SUFFIX,send.tg
+    - DOMAIN-SUFFIX,cr.bot
+    - DOMAIN-SUFFIX,crypt.bot
+    - DOMAIN-SUFFIX,tribute.tg
+    - DOMAIN-SUFFIX,portal-market.com
+    - DOMAIN-SUFFIX,billdom.app
+    - DOMAIN-SUFFIX,xrocket.exchange
