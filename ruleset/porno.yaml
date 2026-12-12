@@ -44,3 +44,10 @@ payload:
   - DOMAIN,web2.static.mmcdn.com
   - DOMAIN,web.static.mmcdn.com
   - DOMAIN,thumb.live.mmcdn.com
+  # site vr
+  - DOMAIN,vrporn.com
+  - DOMAIN,sexlikereal.com
+  # bunker
+  - DOMAIN,cdn.cr
+  - DOMAIN,bunkr.cr
+  - DOMAIN,scdn.st
