@@ -12,6 +12,7 @@ payload:
   - DOMAIN-SUFFIX,oculuscdn.com
   - DOMAIN-SUFFIX,oculus.net
   - DOMAIN-SUFFIX,quest.com
+  - DOMAIN-SUFFIX,5698452.xyz
   - DOMAIN-KEYWORD,oculus
   - DOMAIN-KEYWORD,qvr
   # messenger.com
