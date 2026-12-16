@@ -114,3 +114,8 @@ payload:
   - DOMAIN-SUFFIX,mega.co.nz
   - DOMAIN-SUFFIX,mega.io
   - DOMAIN-SUFFIX,mega.nz
+  # смайлики
+  - DOMAIN-SUFFIX,7tv.app
+  - DOMAIN-SUFFIX,7tv.io
+  - DOMAIN-SUFFIX,betterttv.net
+  - DOMAIN-SUFFIX,frankerfacez.com
