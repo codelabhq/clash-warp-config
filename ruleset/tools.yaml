@@ -78,7 +78,7 @@ payload:
   - DOMAIN-SUFFIX,notionup.com
   - DOMAIN-SUFFIX,notionusercontent.com
   - DOMAIN,http-inputs-notion.splunkcloud.com
-  - DOMAIN-,makenotion.zendesk.com
+  - DOMAIN,makenotion.zendesk.com
   # proton.me
   - DOMAIN,proton-me.cdn.prismic.io
   - DOMAIN,images.prismic.io
